@@ -4,9 +4,9 @@ nitish/node_modules
 backend/node_modules
 
 # environment variables
+
 .env
-backend/.env
-nitish/.env
+.env
 
 # build outputs
 dist
