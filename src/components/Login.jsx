@@ -225,6 +225,10 @@ const Login = () => {
           >
             Submit
           </button>
+            <button type="button" className="btn btn-outline-warning w-100 fw-bold mt-2"
+                onClick={() => navigate('/details')}
+>               📋 View Details
+            </button>
         </div>
       )}
     </div>
